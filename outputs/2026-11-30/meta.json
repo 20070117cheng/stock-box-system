@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-30",
+  "backtest_start": "2026-05-30",
+  "config": {
+    "stop_profit_pct": 10.0,
+    "fixed_loss_pct": 3.0,
+    "high_threshold_pct": 95.0,
+    "add_position_size": 1.0,
+    "initial_size": 1.0,
+    "default_lookback_months": 6,
+    "kd_period": 9,
+    "near_cross_gap": 2.0,
+    "winrate_window_months": 3,
+    "scan_mode": "near_high",
+    "pullback_max_pct": 7.0,
+    "pullback_recency_days": 20,
+    "surge_lookback_days": 490,
+    "surge_rebound_min_pct": 60.0,
+    "scan_filters": [],
+    "volume_surge_ratio": 1.5,
+    "volume_avg_days": 20,
+    "regime_symbol": "0050",
+    "regime_ma_days": 200,
+    "rs_top_pct": 20.0,
+    "rs_lookback_days": 60,
+    "total_capital": 50000,
+    "position_pct": 10.0,
+    "paper_max_new_per_day": 2
+  },
+  "tomorrow_desc": {
+    "1232": "【目前多頭維持中】 出場提示：明日若跌破 160.44 元 (-0.04%) 則將轉為死亡交叉。 | 進場提示：明日收盤需高於 160.44 元方能轉為黃金交叉。",
+    "2618": "【目前多頭維持中】 出場提示：明日若跌破 45.99 元 (-7.92%) 則將轉為死亡交叉。 | 進場提示：明日收盤需高於 45.99 元方能轉為黃金交叉。",
+    "5876": "【目前多頭維持中】 出場提示：明日若跌破 50.18 元 (-5.50%) 則將轉為死亡交叉。 | 進場提示：明日收盤需高於 50.18 元方能轉為黃金交叉。",
+    "9933": "【目前多頭維持中】 出場提示：明日若跌破 53.93 元 (-7.49%) 則將轉為死亡交叉。 | 進場提示：明日收盤需高於 53.93 元方能轉為黃金交叉。",
+    "6199": "【目前多頭維持中】 出場提示：明日若跌破 172.71 元 (-0.74%) 則將轉為死亡交叉。 | 進場提示：明日收盤需高於 172.71 元方能轉為黃金交叉。"
+  }
+}
